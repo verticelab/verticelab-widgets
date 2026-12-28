@@ -1,0 +1,23 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: temporizador
+nome: Temporizador Pomodoro
+descricao: Timer simples ou sequência de foco e pausa.
+categoria: produtividade
+origem: Homarr
+licenca_inspiracao: Apache-2.0
+tipo: temporizador
+tamanho:
+  largura: 2
+  altura: 1
+parametros:
+- campo: foco_minutos
+  tipo: numero
+  padrao: 25
+  obrigatorio: false
+- campo: pausa_minutos
+  tipo: numero
+  padrao: 5
+  obrigatorio: false
+credenciais: []
+atualizacao_segundos: 1
+fonte_externa: null

@@ -1,0 +1,15 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: lista-tarefas
+nome: Lista de tarefas
+descricao: Checklist simples, guardado por conta.
+categoria: produtividade
+origem: Elfsight
+licenca_inspiracao: Ideia própria; sem código copiado
+tipo: lista-tarefas
+tamanho:
+  largura: 2
+  altura: 2
+parametros: []
+credenciais: []
+atualizacao_segundos: null
+fonte_externa: null

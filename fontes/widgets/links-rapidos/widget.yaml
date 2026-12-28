@@ -1,0 +1,19 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: links-rapidos
+nome: Links rápidos
+descricao: Atalhos para endereços escolhidos pela pessoa.
+categoria: navegacao
+origem: Homarr
+licenca_inspiracao: Apache-2.0
+tipo: links
+tamanho:
+  largura: 2
+  altura: 2
+parametros:
+- campo: links
+  tipo: lista
+  padrao: []
+  obrigatorio: true
+credenciais: []
+atualizacao_segundos: null
+fonte_externa: null

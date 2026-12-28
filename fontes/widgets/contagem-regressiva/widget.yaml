@@ -1,0 +1,23 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: contagem-regressiva
+nome: Contagem regressiva
+descricao: Dias até uma data marcada, com nome do evento.
+categoria: tempo
+origem: Homarr
+licenca_inspiracao: Apache-2.0
+tipo: contagem
+tamanho:
+  largura: 2
+  altura: 1
+parametros:
+- campo: titulo
+  tipo: texto
+  padrao: ''
+  obrigatorio: true
+- campo: data
+  tipo: data
+  padrao: null
+  obrigatorio: true
+credenciais: []
+atualizacao_segundos: 3600
+fonte_externa: null

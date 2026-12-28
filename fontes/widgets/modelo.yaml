@@ -1,0 +1,15 @@
+# Copie esta pasta para fontes/widgets/<id>/widget.yaml e preencha.
+id: exemplo                 # kebab-case, igual ao nome da pasta
+nome: Exemplo
+descricao: Uma frase sobre o que o widget mostra.
+categoria: sistema          # tempo, navegacao, midia, produtividade, sistema, outro
+origem: próprio             # Homarr, Elfsight ou próprio
+licenca_inspiracao: Nosso   # licença da ideia de origem
+tipo: exemplo               # nome do renderer existente no VerticeLab
+tamanho:
+  largura: 2
+  altura: 1
+parametros: []              # campo, tipo (texto, numero, booleano, data, lista, arquivo), padrao, obrigatorio
+credenciais: []             # nomes no módulo de chaves e credenciais, nunca o valor
+atualizacao_segundos: null  # intervalo quando houver dado externo
+fonte_externa: null         # url e atribuicao, quando a fonte exigir

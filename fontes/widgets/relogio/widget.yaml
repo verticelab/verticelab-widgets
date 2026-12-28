@@ -1,0 +1,19 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: relogio
+nome: Relógio e data
+descricao: Hora, data e fuso do servidor.
+categoria: tempo
+origem: Homarr
+licenca_inspiracao: Apache-2.0
+tipo: relogio
+tamanho:
+  largura: 2
+  altura: 1
+parametros:
+- campo: formato24h
+  tipo: booleano
+  padrao: true
+  obrigatorio: false
+credenciais: []
+atualizacao_segundos: 1
+fonte_externa: null
