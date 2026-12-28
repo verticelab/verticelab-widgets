@@ -1,0 +1,19 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: alertas-recentes
+nome: Alertas recentes
+descricao: Últimos alertas do histórico e do ntfy.
+categoria: sistema
+origem: próprio
+licenca_inspiracao: Nosso
+tipo: alertas
+tamanho:
+  largura: 2
+  altura: 2
+parametros:
+- campo: quantidade
+  tipo: numero
+  padrao: 5
+  obrigatorio: false
+credenciais: []
+atualizacao_segundos: 60
+fonte_externa: null

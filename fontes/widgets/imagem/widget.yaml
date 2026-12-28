@@ -1,0 +1,23 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: imagem
+nome: Imagem
+descricao: Uma imagem enviada pela pessoa, com legenda opcional.
+categoria: midia
+origem: Elfsight
+licenca_inspiracao: Ideia própria; sem código copiado
+tipo: imagem
+tamanho:
+  largura: 2
+  altura: 2
+parametros:
+- campo: arquivo
+  tipo: arquivo
+  padrao: null
+  obrigatorio: true
+- campo: legenda
+  tipo: texto
+  padrao: ''
+  obrigatorio: false
+credenciais: []
+atualizacao_segundos: null
+fonte_externa: null

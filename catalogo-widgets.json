@@ -1,0 +1,201 @@
+{
+  "versao": 1,
+  "widgets": [
+    {
+      "id": "alertas-recentes",
+      "nome": "Alertas recentes",
+      "descricao": "Últimos alertas do histórico e do ntfy.",
+      "categoria": "sistema",
+      "origem": "próprio",
+      "licenca_inspiracao": "Nosso",
+      "tipo": "alertas",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [
+        {
+          "campo": "quantidade",
+          "tipo": "numero",
+          "padrao": 5,
+          "obrigatorio": false
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": 60,
+      "fonte_externa": null
+    },
+    {
+      "id": "contagem-regressiva",
+      "nome": "Contagem regressiva",
+      "descricao": "Dias até uma data marcada, com nome do evento.",
+      "categoria": "tempo",
+      "origem": "Homarr",
+      "licenca_inspiracao": "Apache-2.0",
+      "tipo": "contagem",
+      "tamanho": {
+        "largura": 2,
+        "altura": 1
+      },
+      "parametros": [
+        {
+          "campo": "titulo",
+          "tipo": "texto",
+          "padrao": "",
+          "obrigatorio": true
+        },
+        {
+          "campo": "data",
+          "tipo": "data",
+          "padrao": null,
+          "obrigatorio": true
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": 3600,
+      "fonte_externa": null
+    },
+    {
+      "id": "imagem",
+      "nome": "Imagem",
+      "descricao": "Uma imagem enviada pela pessoa, com legenda opcional.",
+      "categoria": "midia",
+      "origem": "Elfsight",
+      "licenca_inspiracao": "Ideia própria; sem código copiado",
+      "tipo": "imagem",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [
+        {
+          "campo": "arquivo",
+          "tipo": "arquivo",
+          "padrao": null,
+          "obrigatorio": true
+        },
+        {
+          "campo": "legenda",
+          "tipo": "texto",
+          "padrao": "",
+          "obrigatorio": false
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": null,
+      "fonte_externa": null
+    },
+    {
+      "id": "links-rapidos",
+      "nome": "Links rápidos",
+      "descricao": "Atalhos para endereços escolhidos pela pessoa.",
+      "categoria": "navegacao",
+      "origem": "Homarr",
+      "licenca_inspiracao": "Apache-2.0",
+      "tipo": "links",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [
+        {
+          "campo": "links",
+          "tipo": "lista",
+          "padrao": [],
+          "obrigatorio": true
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": null,
+      "fonte_externa": null
+    },
+    {
+      "id": "lista-tarefas",
+      "nome": "Lista de tarefas",
+      "descricao": "Checklist simples, guardado por conta.",
+      "categoria": "produtividade",
+      "origem": "Elfsight",
+      "licenca_inspiracao": "Ideia própria; sem código copiado",
+      "tipo": "lista-tarefas",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [],
+      "credenciais": [],
+      "atualizacao_segundos": null,
+      "fonte_externa": null
+    },
+    {
+      "id": "relogio",
+      "nome": "Relógio e data",
+      "descricao": "Hora, data e fuso do servidor.",
+      "categoria": "tempo",
+      "origem": "Homarr",
+      "licenca_inspiracao": "Apache-2.0",
+      "tipo": "relogio",
+      "tamanho": {
+        "largura": 2,
+        "altura": 1
+      },
+      "parametros": [
+        {
+          "campo": "formato24h",
+          "tipo": "booleano",
+          "padrao": true,
+          "obrigatorio": false
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": 1,
+      "fonte_externa": null
+    },
+    {
+      "id": "temporizador",
+      "nome": "Temporizador Pomodoro",
+      "descricao": "Timer simples ou sequência de foco e pausa.",
+      "categoria": "produtividade",
+      "origem": "Homarr",
+      "licenca_inspiracao": "Apache-2.0",
+      "tipo": "temporizador",
+      "tamanho": {
+        "largura": 2,
+        "altura": 1
+      },
+      "parametros": [
+        {
+          "campo": "foco_minutos",
+          "tipo": "numero",
+          "padrao": 25,
+          "obrigatorio": false
+        },
+        {
+          "campo": "pausa_minutos",
+          "tipo": "numero",
+          "padrao": 5,
+          "obrigatorio": false
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": 1,
+      "fonte_externa": null
+    },
+    {
+      "id": "uso-do-host",
+      "nome": "Uso do servidor",
+      "descricao": "CPU, memória e disco do host, com os dados que o painel já lê.",
+      "categoria": "sistema",
+      "origem": "Homarr",
+      "licenca_inspiracao": "Apache-2.0",
+      "tipo": "uso-host",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [],
+      "credenciais": [],
+      "atualizacao_segundos": 30,
+      "fonte_externa": null
+    }
+  ]
+}
