@@ -1,0 +1,21 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: tempo
+nome: Previsão do tempo
+descricao: Clima atual e previsão para uma cidade escolhida.
+categoria: tempo
+origem: próprio
+licenca_inspiracao: Dados do Open-Meteo (CC BY 4.0, com atribuição)
+tipo: weather
+tamanho:
+  largura: 2
+  altura: 2
+parametros:
+- campo: cidade
+  tipo: cidade
+  padrao: null
+  obrigatorio: true
+credenciais: []
+atualizacao_segundos: 1800
+fonte_externa:
+  url: https://open-meteo.com
+  atribuicao: Weather data by Open-Meteo.com

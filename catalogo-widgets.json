@@ -8,7 +8,7 @@
       "categoria": "sistema",
       "origem": "próprio",
       "licenca_inspiracao": "Nosso",
-      "tipo": "alertas",
+      "tipo": "alerts",
       "tamanho": {
         "largura": 2,
         "altura": 2
@@ -32,7 +32,7 @@
       "categoria": "tempo",
       "origem": "Homarr",
       "licenca_inspiracao": "Apache-2.0",
-      "tipo": "contagem",
+      "tipo": "countdown",
       "tamanho": {
         "largura": 2,
         "altura": 1
@@ -62,7 +62,7 @@
       "categoria": "midia",
       "origem": "Elfsight",
       "licenca_inspiracao": "Ideia própria; sem código copiado",
-      "tipo": "imagem",
+      "tipo": "image",
       "tamanho": {
         "largura": 2,
         "altura": 2
@@ -92,7 +92,7 @@
       "categoria": "navegacao",
       "origem": "Homarr",
       "licenca_inspiracao": "Apache-2.0",
-      "tipo": "links",
+      "tipo": "link",
       "tamanho": {
         "largura": 2,
         "altura": 2
@@ -116,12 +116,36 @@
       "categoria": "produtividade",
       "origem": "Elfsight",
       "licenca_inspiracao": "Ideia própria; sem código copiado",
-      "tipo": "lista-tarefas",
+      "tipo": "tasks",
       "tamanho": {
         "largura": 2,
         "altura": 2
       },
       "parametros": [],
+      "credenciais": [],
+      "atualizacao_segundos": null,
+      "fonte_externa": null
+    },
+    {
+      "id": "notas",
+      "nome": "Bloco de notas",
+      "descricao": "Notas de texto com título, guardadas por conta.",
+      "categoria": "produtividade",
+      "origem": "próprio",
+      "licenca_inspiracao": "Nosso",
+      "tipo": "notes",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [
+        {
+          "campo": "titulo",
+          "tipo": "texto",
+          "padrao": "Notas",
+          "obrigatorio": false
+        }
+      ],
       "credenciais": [],
       "atualizacao_segundos": null,
       "fonte_externa": null
@@ -133,7 +157,7 @@
       "categoria": "tempo",
       "origem": "Homarr",
       "licenca_inspiracao": "Apache-2.0",
-      "tipo": "relogio",
+      "tipo": "clock",
       "tamanho": {
         "largura": 2,
         "altura": 1
@@ -151,13 +175,57 @@
       "fonte_externa": null
     },
     {
+      "id": "status",
+      "nome": "Status dos serviços",
+      "descricao": "Estado dos serviços e apps do servidor.",
+      "categoria": "sistema",
+      "origem": "próprio",
+      "licenca_inspiracao": "Nosso",
+      "tipo": "status",
+      "tamanho": {
+        "largura": 2,
+        "altura": 1
+      },
+      "parametros": [],
+      "credenciais": [],
+      "atualizacao_segundos": 60,
+      "fonte_externa": null
+    },
+    {
+      "id": "tempo",
+      "nome": "Previsão do tempo",
+      "descricao": "Clima atual e previsão para uma cidade escolhida.",
+      "categoria": "tempo",
+      "origem": "próprio",
+      "licenca_inspiracao": "Dados do Open-Meteo (CC BY 4.0, com atribuição)",
+      "tipo": "weather",
+      "tamanho": {
+        "largura": 2,
+        "altura": 2
+      },
+      "parametros": [
+        {
+          "campo": "cidade",
+          "tipo": "cidade",
+          "padrao": null,
+          "obrigatorio": true
+        }
+      ],
+      "credenciais": [],
+      "atualizacao_segundos": 1800,
+      "fonte_externa": {
+        "url": "https://open-meteo.com",
+        "atribuicao": "Weather data by Open-Meteo.com"
+      }
+    },
+    {
       "id": "temporizador",
       "nome": "Temporizador Pomodoro",
       "descricao": "Timer simples ou sequência de foco e pausa.",
       "categoria": "produtividade",
       "origem": "Homarr",
       "licenca_inspiracao": "Apache-2.0",
-      "tipo": "temporizador",
+      "tipo": "pomodoro",
       "tamanho": {
         "largura": 2,
         "altura": 1
@@ -178,23 +246,6 @@
       ],
       "credenciais": [],
       "atualizacao_segundos": 1,
-      "fonte_externa": null
-    },
-    {
-      "id": "uso-do-host",
-      "nome": "Uso do servidor",
-      "descricao": "CPU, memória e disco do host, com os dados que o painel já lê.",
-      "categoria": "sistema",
-      "origem": "Homarr",
-      "licenca_inspiracao": "Apache-2.0",
-      "tipo": "uso-host",
-      "tamanho": {
-        "largura": 2,
-        "altura": 2
-      },
-      "parametros": [],
-      "credenciais": [],
-      "atualizacao_segundos": 30,
       "fonte_externa": null
     }
   ]

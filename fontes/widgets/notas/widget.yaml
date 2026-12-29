@@ -1,0 +1,19 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: notas
+nome: Bloco de notas
+descricao: Notas de texto com título, guardadas por conta.
+categoria: produtividade
+origem: próprio
+licenca_inspiracao: Nosso
+tipo: notes
+tamanho:
+  largura: 2
+  altura: 2
+parametros:
+- campo: titulo
+  tipo: texto
+  padrao: Notas
+  obrigatorio: false
+credenciais: []
+atualizacao_segundos: null
+fonte_externa: null

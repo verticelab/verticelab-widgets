@@ -6,6 +6,10 @@ import yaml
 RAIZ = pathlib.Path(__file__).resolve().parent
 OBRIGATORIOS = ["id", "nome", "descricao", "categoria", "origem", "tipo", "tamanho"]
 ORIGENS = {"Homarr", "Elfsight", "próprio"}
+# Tipos que o VerticeLab sabe desenhar (KINDS em HomeWidgets.svelte).
+TIPOS = {"weather", "notes", "clock", "countdown", "feed", "minecraft", "trello", "uptime-kuma",
+         "calendar", "github", "link", "tasks", "pomodoro", "image", "alerts", "rates", "qrcode",
+         "vikunja", "status"}
 
 def main():
     widgets, erros, ids = [], [], set()
@@ -21,6 +25,8 @@ def main():
             erros.append(f"{pasta}: id repetido")
         if dados.get("origem") not in ORIGENS:
             erros.append(f"{pasta}: origem inválida")
+        if dados.get("tipo") not in TIPOS:
+            erros.append(f"{pasta}: tipo {dados.get('tipo')!r} não existe no VerticeLab")
         ids.add(dados.get("id"))
         widgets.append(dados)
     if erros:

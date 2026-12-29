@@ -5,7 +5,7 @@ descricao: Dias até uma data marcada, com nome do evento.
 categoria: tempo
 origem: Homarr
 licenca_inspiracao: Apache-2.0
-tipo: contagem
+tipo: countdown
 tamanho:
   largura: 2
   altura: 1

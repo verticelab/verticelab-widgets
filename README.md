@@ -16,13 +16,15 @@ Regras completas: [loja.md](loja.md).
 
 | Widget | O que faz | Precisa de |
 |---|---|---|
+| Previsão do tempo | Clima atual e previsão para a cidade escolhida. | Dados do Open-Meteo, sem chave (atribuição obrigatória) |
+| Bloco de notas | Notas de texto com título, guardadas por conta. | Nada |
+| Status dos serviços | Estado dos serviços e apps do servidor. | Nada |
 | Relógio e data | Mostra hora, data e fuso do servidor, com opção de 24 horas. | Nada |
 | Contagem regressiva | Mostra quantos dias faltam até uma data marcada, com o nome do evento. | Nada |
 | Links rápidos | Atalhos para endereços que a pessoa escolhe. | Nada |
 | Imagem | Mostra uma imagem enviada pela pessoa, com legenda opcional. | Nada |
 | Lista de tarefas | Checklist simples, guardado por conta. | Nada |
 | Temporizador Pomodoro | Timer simples ou sequência de foco e pausa (padrão 25 e 5 minutos). | Nada |
-| Uso do servidor | CPU, memória e disco do host, com os dados que o painel já lê. | Nada |
 | Alertas recentes | Últimos alertas do histórico e do ntfy (padrão 5). | Nada |
 
 Fotos dos widgets ainda não foram incluídas. Serão tiradas da tela real com uma API simulada, sem IP, domínio ou dados do servidor.
@@ -36,7 +38,7 @@ descricao: Hora, data e fuso do servidor.
 categoria: tempo            # tempo, navegacao, midia, produtividade, sistema, outro
 origem: Homarr              # Homarr, Elfsight ou próprio
 licenca_inspiracao: Apache-2.0
-tipo: relogio               # nome do renderer que existe no VerticeLab
+tipo: clock                  # um dos tipos que o VerticeLab desenha (lista em gerar.py)
 tamanho:
   largura: 2
   altura: 1
@@ -63,7 +65,7 @@ Campos obrigatórios: `id`, `nome`, `descricao`, `categoria`, `origem`, `tipo` e
    ```
 
    Ele aponta campos faltando, `id` repetido e `origem` inválida. Se tudo estiver certo, gera `catalogo-widgets.json`.
-4. No VerticeLab, o `tipo` precisa de um renderer. Hoje isso é feito no código do projeto (componente em `components/widgets`, tipo em `app/home_widgets.py`).
+4. O `tipo` precisa ser um dos tipos que o VerticeLab desenha. O validador confere a lista. Um tipo novo exige código no VerticeLab (componente em `frontend/src/components/widgets`, tipo em `app/home_widgets.py`, entrada em `KINDS`).
 5. Abra um PR com o título começando por `[Widget]`.
 
 ## Versões
