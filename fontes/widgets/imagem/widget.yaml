@@ -5,7 +5,7 @@ descricao: Uma imagem enviada pela pessoa, com legenda opcional.
 categoria: midia
 origem: Elfsight
 licenca_inspiracao: Ideia própria; sem código copiado
-tipo: imagem
+tipo: image
 tamanho:
   largura: 2
   altura: 2

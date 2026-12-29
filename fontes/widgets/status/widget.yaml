@@ -1,0 +1,15 @@
+# Definição de widget do VerticeLab. Versionar no GitOps junto com os apps.
+id: status
+nome: Status dos serviços
+descricao: Estado dos serviços e apps do servidor.
+categoria: sistema
+origem: próprio
+licenca_inspiracao: Nosso
+tipo: status
+tamanho:
+  largura: 2
+  altura: 1
+parametros: []
+credenciais: []
+atualizacao_segundos: 60
+fonte_externa: null

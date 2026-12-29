@@ -5,7 +5,7 @@ descricao: Hora, data e fuso do servidor.
 categoria: tempo
 origem: Homarr
 licenca_inspiracao: Apache-2.0
-tipo: relogio
+tipo: clock
 tamanho:
   largura: 2
   altura: 1

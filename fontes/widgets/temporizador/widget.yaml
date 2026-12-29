@@ -5,7 +5,7 @@ descricao: Timer simples ou sequência de foco e pausa.
 categoria: produtividade
 origem: Homarr
 licenca_inspiracao: Apache-2.0
-tipo: temporizador
+tipo: pomodoro
 tamanho:
   largura: 2
   altura: 1
